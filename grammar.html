@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 3 English Grammar Worksheet - 50 MCQs</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fb;
+      color: #222;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    header {
+      text-align: center;
+      border-bottom: 3px solid #2b6cb0;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0;
+      color: #2b6cb0;
+      font-size: 26px;
+    }
+    header p {
+      margin: 5px 0 0;
+      color: #555;
+      font-size: 15px;
+    }
+    .student-info {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 15px;
+      background: #edf2f7;
+      padding: 12px 18px;
+      border-radius: 6px;
+      margin-bottom: 25px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .student-info span {
+      flex: 1 1 200px;
+    }
+    .section-title {
+      background: #2b6cb0;
+      color: #ffffff;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-size: 17px;
+      margin-top: 28px;
+      margin-bottom: 15px;
+    }
+    .question-block {
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed #d2d6dc;
+    }
+    .question-text {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 6px 15px;
+      padding-left: 18px;
+    }
+    .options label {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 15px;
+    }
+    .controls {
+      text-align: center;
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    button {
+      background-color: #2b6cb0;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover {
+      background-color: #2c5282;
+    }
+    button.secondary {
+      background-color: #4a5568;
+    }
+    button.secondary:hover {
+      background-color: #2d3748;
+    }
+    #score-box {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      color: #2f855a;
+      display: none;
+      padding: 12px;
+      background: #f0fff4;
+      border: 2px solid #9ae6b4;
+      border-radius: 6px;
+    }
+    .answer-key {
+      margin-top: 40px;
+      padding: 20px;
+      background: #f7fafc;
+      border: 1px solid #cbd5e0;
+      border-radius: 8px;
+    }
+    .answer-key h2 {
+      margin-top: 0;
+      font-size: 19px;
+      color: #2d3748;
+      border-bottom: 2px solid #cbd5e0;
+      padding-bottom: 8px;
+    }
+    .answers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 8px;
+      font-size: 14px;
+    }
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .container {
+        box-shadow: none;
+        padding: 10px;
+      }
+      .controls, #score-box {
+        display: none !important;
+      }
+      .answer-key {
+        page-break-before: always;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Grade 3 English Grammar Worksheet</h1>
+      <p>Articles &bull; Doing Words &bull; Describing Words &bull; Am/Is/Are &bull; There is/There are &bull; This/That/These/Those &bull; Has/Have</p>
+    </header>
+
+    <div class="student-info">
+      <span>Name: ___________________________</span>
+      <span>Class &amp; Sec: _________</span>
+      <span>Date: ______________</span>
+    </div>
+
+    <form id="quizForm">
+      <!-- Topic 1: A / An (Articles) -->
+      <div class="section-title">Section 1: A / An (Articles)</div>
+
+      <div class="question-block">
+        <div class="question-text">1. Riya ate ______ apple for breakfast.</div>
+        <div class="options">
+          <label><input type="radio" name="q1" value="A"> A) a</label>
+          <label><input type="radio" name="q1" value="B"> B) an</label>
+          <label><input type="radio" name="q1" value="C"> C) two</label>
+          <label><input type="radio" name="q1" value="D"> D) none</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">2. I saw ______ big elephant at the zoo.</div>
+        <div class="options">
+          <label><input type="radio" name="q2" value="A"> A) an</label>
+          <label><input type="radio" name="q2" value="B"> B) a</label>
+          <label><input type="radio" name="q2" value="C"> C) these</label>
+          <label><input type="radio" name="q2" value="D"> D) those</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">3. Carry ______ umbrella when it rains.</div>
+        <div class="options">
+          <label><input type="radio" name="q3" value="A"> A) a</label>
+          <label><input type="radio" name="q3" value="B"> B) an</label>
+          <label><input type="radio" name="q3" value="C"> C) many</label>
+          <label><input type="radio" name="q3" value="D"> D) are</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">4. My father bought me ______ new bicycle.</div>
+        <div class="options">
+          <label><input type="radio" name="q4" value="A"> A) an</label>
+          <label><input type="radio" name="q4" value="B"> B) a</label>
+          <label><input type="radio" name="q4" value="C"> C) is</label>
+          <label><input type="radio" name="q4" value="D"> D) have</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">5. There is ______ owl sitting on the branch.</div>
+        <div class="options">
+          <label><input type="radio" name="q5" value="A"> A) a</label>
+          <label><input type="radio" name="q5" value="B"> B) an</label>
+          <label><input type="radio" name="q5" value="C"> C) two</label>
+          <label><input type="radio" name="q5" value="D"> D) some</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">6. She is wearing ______ uniform to school.</div>
+        <div class="options">
+          <label><input type="radio" name="q6" value="A"> A) an</label>
+          <label><input type="radio" name="q6" value="B"> B) a</label>
+          <label><input type="radio" name="q6" value="C"> C) are</label>
+          <label><input type="radio" name="q6" value="D"> D) those</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">7. He waited for ______ hour at the bus stop.</div>
+        <div class="options">
+          <label><input type="radio" name="q7" value="A"> A) a</label>
+          <label><input type="radio" name="q7" value="B"> B) an</label>
+          <label><input type="radio" name="q7" value="C"> C) has</label>
+          <label><input type="radio" name="q7" value="D"> D) were</label>
+        </div>
+      </div>
+
+      <!-- Topic 2: Doing words (Verbs) -->
+      <div class="section-title">Section 2: Doing Words (Verbs)</div>
+
+      <div class="question-block">
+        <div class="question-text">8. Which word is a doing word (verb)?</div>
+        <div class="options">
+          <label><input type="radio" name="q8" value="A"> A) Table</label>
+          <label><input type="radio" name="q8" value="B"> B) Jump</label>
+          <label><input type="radio" name="q8" value="C"> C) Happy</label>
+          <label><input type="radio" name="q8" value="D"> D) Green</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">9. Birds ______ high in the sky.</div>
+        <div class="options">
+          <label><input type="radio" name="q9" value="A"> A) swim</label>
+          <label><input type="radio" name="q9" value="B"> B) fly</label>
+          <label><input type="radio" name="q9" value="C"> C) blue</label>
+          <label><input type="radio" name="q9" value="D"> D) soft</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">10. Find the doing word in: "The baby sleeps peacefully."</div>
+        <div class="options">
+          <label><input type="radio" name="q10" value="A"> A) baby</label>
+          <label><input type="radio" name="q10" value="B"> B) sleeps</label>
+          <label><input type="radio" name="q10" value="C"> C) The</label>
+          <label><input type="radio" name="q10" value="D"> D) peacefully</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">11. Rohan ______ a story book every night.</div>
+        <div class="options">
+          <label><input type="radio" name="q11" value="A"> A) reads</label>
+          <label><input type="radio" name="q11" value="B"> B) tall</label>
+          <label><input type="radio" name="q11" value="C"> C) pencil</label>
+          <label><input type="radio" name="q11" value="D"> D) sweet</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">12. Which of the following is NOT a doing word?</div>
+        <div class="options">
+          <label><input type="radio" name="q12" value="A"> A) Dance</label>
+          <label><input type="radio" name="q12" value="B"> B) Write</label>
+          <label><input type="radio" name="q12" value="C"> C) Apple</label>
+          <label><input type="radio" name="q12" value="D"> D) Sing</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">13. Fish ______ in the water.</div>
+        <div class="options">
+          <label><input type="radio" name="q13" value="A"> A) climb</label>
+          <label><input type="radio" name="q13" value="B"> B) swim</label>
+          <label><input type="radio" name="q13" value="C"> C) write</label>
+          <label><input type="radio" name="q13" value="D"> D) drive</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">14. Identify the verb: "Dogs bark at strangers."</div>
+        <div class="options">
+          <label><input type="radio" name="q14" value="A"> A) Dogs</label>
+          <label><input type="radio" name="q14" value="B"> B) bark</label>
+          <label><input type="radio" name="q14" value="C"> C) at</label>
+          <label><input type="radio" name="q14" value="D"> D) strangers</label>
+        </div>
+      </div>
+
+      <!-- Topic 3: Describing words (Adjectives) -->
+      <div class="section-title">Section 3: Describing Words (Adjectives)</div>
+
+      <div class="question-block">
+        <div class="question-text">15. Which word is a describing word (adjective)?</div>
+        <div class="options">
+          <label><input type="radio" name="q15" value="A"> A) Run</label>
+          <label><input type="radio" name="q15" value="B"> B) Beautiful</label>
+          <label><input type="radio" name="q15" value="C"> C) School</label>
+          <label><input type="radio" name="q15" value="D"> D) Eat</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">16. Ice cream is very ______.</div>
+        <div class="options">
+          <label><input type="radio" name="q16" value="A"> A) hot</label>
+          <label><input type="radio" name="q16" value="B"> B) cold</label>
+          <label><input type="radio" name="q16" value="C"> C) salty</label>
+          <label><input type="radio" name="q16" value="D"> D) spicy</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">17. Find the describing word: "The giraffe has a long neck."</div>
+        <div class="options">
+          <label><input type="radio" name="q17" value="A"> A) giraffe</label>
+          <label><input type="radio" name="q17" value="B"> B) has</label>
+          <label><input type="radio" name="q17" value="C"> C) long</label>
+          <label><input type="radio" name="q17" value="D"> D) neck</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">18. A lemon tastes ______.</div>
+        <div class="options">
+          <label><input type="radio" name="q18" value="A"> A) sour</label>
+          <label><input type="radio" name="q18" value="B"> B) sweet</label>
+          <label><input type="radio" name="q18" value="C"> C) loud</label>
+          <label><input type="radio" name="q18" value="D"> D) square</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">19. Choose the describing word in: "Meera wore a red dress."</div>
+        <div class="options">
+          <label><input type="radio" name="q19" value="A"> A) Meera</label>
+          <label><input type="radio" name="q19" value="B"> B) wore</label>
+          <label><input type="radio" name="q19" value="C"> C) red</label>
+          <label><input type="radio" name="q19" value="D"> D) dress</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">20. The pillow is very ______.</div>
+        <div class="options">
+          <label><input type="radio" name="q20" value="A"> A) soft</label>
+          <label><input type="radio" name="q20" value="B"> B) sharp</label>
+          <label><input type="radio" name="q20" value="C"> C) bitter</label>
+          <label><input type="radio" name="q20" value="D"> D) noisy</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">21. Which word describes the sun?</div>
+        <div class="options">
+          <label><input type="radio" name="q21" value="A"> A) Bright</label>
+          <label><input type="radio" name="q21" value="B"> B) Walk</label>
+          <label><input type="radio" name="q21" value="C"> C) Chair</label>
+          <label><input type="radio" name="q21" value="D"> D) Sing</label>
+        </div>
+      </div>
+
+      <!-- Topic 4: Am / Is / Are (To be verbs) -->
+      <div class="section-title">Section 4: Am / Is / Are (To Be Verbs)</div>
+
+      <div class="question-block">
+        <div class="question-text">22. I ______ eight years old.</div>
+        <div class="options">
+          <label><input type="radio" name="q22" value="A"> A) is</label>
+          <label><input type="radio" name="q22" value="B"> B) am</label>
+          <label><input type="radio" name="q22" value="C"> C) are</label>
+          <label><input type="radio" name="q22" value="D"> D) has</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">23. She ______ my best friend.</div>
+        <div class="options">
+          <label><input type="radio" name="q23" value="A"> A) am</label>
+          <label><input type="radio" name="q23" value="B"> B) are</label>
+          <label><input type="radio" name="q23" value="C"> C) is</label>
+          <label><input type="radio" name="q23" value="D"> D) have</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">24. They ______ playing football in the park.</div>
+        <div class="options">
+          <label><input type="radio" name="q24" value="A"> A) is</label>
+          <label><input type="radio" name="q24" value="B"> B) am</label>
+          <label><input type="radio" name="q24" value="C"> C) are</label>
+          <label><input type="radio" name="q24" value="D"> D) has</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">25. You ______ a very smart student.</div>
+        <div class="options">
+          <label><input type="radio" name="q25" value="A"> A) am</label>
+          <label><input type="radio" name="q25" value="B"> B) is</label>
+          <label><input type="radio" name="q25" value="C"> C) are</label>
+          <label><input type="radio" name="q25" value="D"> D) has</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">26. The dog ______ barking loudly.</div>
+        <div class="options">
+          <label><input type="radio" name="q26" value="A"> A) are</label>
+          <label><input type="radio" name="q26" value="B"> B) is</label>
+          <label><input type="radio" name="q26" value="C"> C) am</label>
+          <label><input type="radio" name="q26" value="D"> D) have</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">27. We ______ going on a school picnic tomorrow.</div>
+        <div class="options">
+          <label><input type="radio" name="q27" value="A"> A) am</label>
+          <label><input type="radio" name="q27" value="B"> B) is</label>
+          <label><input type="radio" name="q27" value="C"> C) are</label>
+          <label><input type="radio" name="q27" value="D"> D) has</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">28. I ______ happy to see you!</div>
+        <div class="options">
+          <label><input type="radio" name="q28" value="A"> A) am</label>
+          <label><input type="radio" name="q28" value="B"> B) is</label>
+          <label><input type="radio" name="q28" value="C"> C) are</label>
+          <label><input type="radio" name="q28" value="D"> D) has</label>
+        </div>
+      </div>
+
+      <!-- Topic 5: There is / There are -->
+      <div class="section-title">Section 5: There is / There are</div>
+
+      <div class="question-block">
+        <div class="question-text">29. ______ a red ball under the table.</div>
+        <div class="options">
+          <label><input type="radio" name="q29" value="A"> A) There are</label>
+          <label><input type="radio" name="q29" value="B"> B) There is</label>
+          <label><input type="radio" name="q29" value="C"> C) Those are</label>
+          <label><input type="radio" name="q29" value="D"> D) These are</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">30. ______ seven days in a week.</div>
+        <div class="options">
+          <label><input type="radio" name="q30" value="A"> A) There is</label>
+          <label><input type="radio" name="q30" value="B"> B) There are</label>
+          <label><input type="radio" name="q30" value="C"> C) This is</label>
+          <label><input type="radio" name="q30" value="D"> D) That is</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">31. ______ many colourful flowers in the garden.</div>
+        <div class="options">
+          <label><input type="radio" name="q31" value="A"> A) There is</label>
+          <label><input type="radio" name="q31" value="B"> B) There are</label>
+          <label><input type="radio" name="q31" value="C"> C) That is</label>
+          <label><input type="radio" name="q31" value="D"> D) It is</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">32. ______ a glass of milk on the kitchen counter.</div>
+        <div class="options">
+          <label><input type="radio" name="q32" value="A"> A) There are</label>
+          <label><input type="radio" name="q32" value="B"> B) There is</label>
+          <label><input type="radio" name="q32" value="C"> C) These are</label>
+          <label><input type="radio" name="q32" value="D"> D) Those are</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">33. ______ thirty students in our classroom.</div>
+        <div class="options">
+          <label><input type="radio" name="q33" value="A"> A) There is</label>
+          <label><input type="radio" name="q33" value="B"> B) There are</label>
+          <label><input type="radio" name="q33" value="C"> C) This is</label>
+          <label><input type="radio" name="q33" value="D"> D) He is</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">34. ______ a rainbow in the sky after the rain.</div>
+        <div class="options">
+          <label><input type="radio" name="q34" value="A"> A) There are</label>
+          <label><input type="radio" name="q34" value="B"> B) There is</label>
+          <label><input type="radio" name="q34" value="C"> C) Those are</label>
+          <label><input type="radio" name="q34" value="D"> D) They are</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">35. ______ twelve months in a year.</div>
+        <div class="options">
+          <label><input type="radio" name="q35" value="A"> A) There is</label>
+          <label><input type="radio" name="q35" value="B"> B) There are</label>
+          <label><input type="radio" name="q35" value="C"> C) That is</label>
+          <label><input type="radio" name="q35" value="D"> D) She is</label>
+        </div>
+      </div>
+
+      <!-- Topic 6: This / That / These / Those -->
+      <div class="section-title">Section 6: This / That / These / Those</div>
+
+      <div class="question-block">
+        <div class="question-text">36. ______ is my pencil right here in my hand.</div>
+        <div class="options">
+          <label><input type="radio" name="q36" value="A"> A) That</label>
+          <label><input type="radio" name="q36" value="B"> B) This</label>
+          <label><input type="radio" name="q36" value="C"> C) These</label>
+          <label><input type="radio" name="q36" value="D"> D) Those</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">37. Look up! ______ is a bright star far away in the sky.</div>
+        <div class="options">
+          <label><input type="radio" name="q37" value="A"> A) This</label>
+          <label><input type="radio" name="q37" value="B"> B) That</label>
+          <label><input type="radio" name="q37" value="C"> C) These</label>
+          <label><input type="radio" name="q37" value="D"> D) Those</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">38. ______ are my new shoes here beside me.</div>
+        <div class="options">
+          <label><input type="radio" name="q38" value="A"> A) This</label>
+          <label><input type="radio" name="q38" value="B"> B) That</label>
+          <label><input type="radio" name="q38" value="C"> C) These</label>
+          <label><input type="radio" name="q38" value="D"> D) Those</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">39. ______ birds flying high over the mountains are eagles.</div>
+        <div class="options">
+          <label><input type="radio" name="q39" value="A"> A) This</label>
+          <label><input type="radio" name="q39" value="B"> B) That</label>
+          <label><input type="radio" name="q39" value="C"> C) These</label>
+          <label><input type="radio" name="q39" value="D"> D) Those</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">40. ______ books on my desk belong to Aarav.</div>
+        <div class="options">
+          <label><input type="radio" name="q40" value="A"> A) These</label>
+          <label><input type="radio" name="q40" value="B"> B) This</label>
+          <label><input type="radio" name="q40" value="C"> C) That</label>
+          <label><input type="radio" name="q40" value="D"> D) It</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">41. Can you pass me ______ bottle kept on the far shelf?</div>
+        <div class="options">
+          <label><input type="radio" name="q41" value="A"> A) these</label>
+          <label><input type="radio" name="q41" value="B"> B) that</label>
+          <label><input type="radio" name="q41" value="C"> C) this</label>
+          <label><input type="radio" name="q41" value="D"> D) those</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">42. ______ mangoes in my basket are very sweet.</div>
+        <div class="options">
+          <label><input type="radio" name="q42" value="A"> A) This</label>
+          <label><input type="radio" name="q42" value="B"> B) That</label>
+          <label><input type="radio" name="q42" value="C"> C) These</label>
+          <label><input type="radio" name="q42" value="D"> D) Is</label>
+        </div>
+      </div>
+
+      <!-- Topic 7: Has / Have (Have words) -->
+      <div class="section-title">Section 7: Has / Have (Have Words)</div>
+
+      <div class="question-block">
+        <div class="question-text">43. I ______ two pet rabbits at home.</div>
+        <div class="options">
+          <label><input type="radio" name="q43" value="A"> A) has</label>
+          <label><input type="radio" name="q43" value="B"> B) have</label>
+          <label><input type="radio" name="q43" value="C"> C) is</label>
+          <label><input type="radio" name="q43" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">44. An elephant ______ a long trunk.</div>
+        <div class="options">
+          <label><input type="radio" name="q44" value="A"> A) have</label>
+          <label><input type="radio" name="q44" value="B"> B) has</label>
+          <label><input type="radio" name="q44" value="C"> C) are</label>
+          <label><input type="radio" name="q44" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">45. They ______ a big house near the river.</div>
+        <div class="options">
+          <label><input type="radio" name="q45" value="A"> A) has</label>
+          <label><input type="radio" name="q45" value="B"> B) have</label>
+          <label><input type="radio" name="q45" value="C"> C) is</label>
+          <label><input type="radio" name="q45" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">46. Kabir ______ a blue school bag.</div>
+        <div class="options">
+          <label><input type="radio" name="q46" value="A"> A) have</label>
+          <label><input type="radio" name="q46" value="B"> B) has</label>
+          <label><input type="radio" name="q46" value="C"> C) are</label>
+          <label><input type="radio" name="q46" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">47. We ______ music class every Friday.</div>
+        <div class="options">
+          <label><input type="radio" name="q47" value="A"> A) has</label>
+          <label><input type="radio" name="q47" value="B"> B) have</label>
+          <label><input type="radio" name="q47" value="C"> C) is</label>
+          <label><input type="radio" name="q47" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">48. She ______ long curly hair.</div>
+        <div class="options">
+          <label><input type="radio" name="q48" value="A"> A) have</label>
+          <label><input type="radio" name="q48" value="B"> B) has</label>
+          <label><input type="radio" name="q48" value="C"> C) are</label>
+          <label><input type="radio" name="q48" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">49. You ______ a wonderful smile!</div>
+        <div class="options">
+          <label><input type="radio" name="q49" value="A"> A) has</label>
+          <label><input type="radio" name="q49" value="B"> B) have</label>
+          <label><input type="radio" name="q49" value="C"> C) is</label>
+          <label><input type="radio" name="q49" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-text">50. A bicycle ______ two wheels.</div>
+        <div class="options">
+          <label><input type="radio" name="q50" value="A"> A) have</label>
+          <label><input type="radio" name="q50" value="B"> B) has</label>
+          <label><input type="radio" name="q50" value="C"> C) are</label>
+          <label><input type="radio" name="q50" value="D"> D) am</label>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button type="button" onclick="checkAnswers()">Check Score</button>
+        <button type="button" class="secondary" onclick="resetQuiz()">Reset</button>
+        <button type="button" class="secondary" onclick="window.print()">Print Worksheet</button>
+      </div>
+
+      <div id="score-box"></div>
+    </form>
+
+    <!-- Answer Key Section -->
+    <div class="answer-key">
+      <h2>Answer Key</h2>
+      <div class="answers-grid">
+        <div>1. B (an)</div>
+        <div>2. B (a)</div>
+        <div>3. B (an)</div>
+        <div>4. B (a)</div>
+        <div>5. B (an)</div>
+        <div>6. B (a)</div>
+        <div>7. B (an)</div>
+        <div>8. B (Jump)</div>
+        <div>9. B (fly)</div>
+        <div>10. B (sleeps)</div>
+        <div>11. A (reads)</div>
+        <div>12. C (Apple)</div>
+        <div>13. B (swim)</div>
+        <div>14. B (bark)</div>
+        <div>15. B (Beautiful)</div>
+        <div>16. B (cold)</div>
+        <div>17. C (long)</div>
+        <div>18. A (sour)</div>
+        <div>19. C (red)</div>
+        <div>20. A (soft)</div>
+        <div>21. A (Bright)</div>
+        <div>22. B (am)</div>
+        <div>23. C (is)</div>
+        <div>24. C (are)</div>
+        <div>25. C (are)</div>
+        <div>26. B (is)</div>
+        <div>27. C (are)</div>
+        <div>28. A (am)</div>
+        <div>29. B (There is)</div>
+        <div>30. B (There are)</div>
+        <div>31. B (There are)</div>
+        <div>32. B (There is)</div>
+        <div>33. B (There are)</div>
+        <div>34. B (There is)</div>
+        <div>35. B (There are)</div>
+        <div>36. B (This)</div>
+        <div>37. B (That)</div>
+        <div>38. C (These)</div>
+        <div>39. D (Those)</div>
+        <div>40. A (These)</div>
+        <div>41. B (that)</div>
+        <div>42. C (These)</div>
+        <div>43. B (have)</div>
+        <div>44. B (has)</div>
+        <div>45. B (have)</div>
+        <div>46. B (has)</div>
+        <div>47. B (have)</div>
+        <div>48. B (has)</div>
+        <div>49. B (have)</div>
+        <div>50. B (has)</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const correctAnswers = {
+      q1: "B", q2: "B", q3: "B", q4: "B", q5: "B", q6: "B", q7: "B",
+      q8: "B", q9: "B", q10: "B", q11: "A", q12: "C", q13: "B", q14: "B",
+      q15: "B", q16: "B", q17: "C", q18: "A", q19: "C", q20: "A", q21: "A",
+      q22: "B", q23: "C", q24: "C", q25: "C", q26: "B", q27: "C", q28: "A",
+      q29: "B", q30: "B", q31: "B", q32: "B", q33: "B", q34: "B", q35: "B",
+      q36: "B", q37: "B", q38: "C", q39: "D", q40: "A", q41: "B", q42: "C",
+      q43: "B", q44: "B", q45: "B", q46: "B", q47: "B", q48: "B", q49: "B", q50: "B"
+    };
+
+    function checkAnswers() {
+      let score = 0;
+      const total = Object.keys(correctAnswers).length;
+
+      for (let key in correctAnswers) {
+        const selected = document.querySelector(`input[name="${key}"]:checked`);
+        const options = document.querySelectorAll(`input[name="${key}"]`);
+        
+        options.forEach(opt => {
+          opt.parentElement.style.color = "#222";
+          opt.parentElement.style.fontWeight = "normal";
+        });
+
+        if (selected) {
+          if (selected.value === correctAnswers[key]) {
+            score++;
+            selected.parentElement.style.color = "#2f855a";
+            selected.parentElement.style.fontWeight = "bold";
+          } else {
+            selected.parentElement.style.color = "#c53030";
+            selected.parentElement.style.fontWeight = "bold";
+          }
+        }
+      }
+
+      const scoreBox = document.getElementById("score-box");
+      scoreBox.style.display = "block";
+      scoreBox.textContent = `You scored ${score} out of ${total}!`;
+    }
+
+    function resetQuiz() {
+      document.getElementById("quizForm").reset();
+      const labels = document.querySelectorAll(".options label");
+      labels.forEach(label => {
+        label.style.color = "#222";
+        label.style.fontWeight = "normal";
+      });
+      const scoreBox = document.getElementById("score-box");
+      scoreBox.style.display = "none";
+    }
+  </script>
+</body>
+</html>
